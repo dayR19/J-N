@@ -1,0 +1,5 @@
+Programa error2(){
+    entero a;
+    si (a>5){
+        Imprimir("mayor");
+}

@@ -1,0 +1,23 @@
+entero suma(entero a, entero b){
+    retornar(a+b);
+}
+
+menu(entero a, entero b){
+    si (a>b){
+        Imprimir("el numero ".a." es mayor");
+    }
+}
+
+Programa prueba(){
+    entero a;
+    entero b;
+
+    a=Ingresar("ingrese a");
+    b=Ingresar("ingrese b");
+
+    si (a>b){
+        Imprimir("El numero mayor es".a);
+    }delocontrario{
+        Imprimir("El numero mayor es".b);
+    }
+}

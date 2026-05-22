@@ -1,0 +1,5 @@
+Programa arreglo(){
+    entero numeros[10];
+    decimal matriz[3,3];
+    Imprimir("Arreglos declarados correctamente");
+}

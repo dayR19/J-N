@@ -1,0 +1,4 @@
+Programa error1(){
+    entero a
+    entero b;
+}

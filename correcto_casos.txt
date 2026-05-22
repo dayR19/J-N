@@ -1,0 +1,16 @@
+Programa prueba3(){
+    entero menu;
+    Imprimir("Ingrese opcion");
+    menu=Ingresar("Ingrese opcion");
+
+    casos menu {
+        Caso 1:
+            Imprimir("Opcion uno");
+            parar;
+        Caso 2:
+            Imprimir("Opcion dos");
+            parar;
+        defecto:
+            Imprimir("Opcion incorrecta");
+    }
+}
